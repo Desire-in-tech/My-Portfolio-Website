@@ -117,7 +117,7 @@ export default function CookiesPolicy() {
             </p>
             <p>
               Privacy questions can be sent to{' '}
-              <a href="mailto:desireintech@gmail.com">desireintech@gmail.com</a>. The site
+              <a href="mailto:desire@desireedev.site">desire@desireedev.site</a>. The site
               operator is Desire E. The effective date of this page is September 27, 2026.
             </p>
           </div>

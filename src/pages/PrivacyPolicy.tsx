@@ -30,7 +30,7 @@ export default function PrivacyPolicy() {
             <h2>Who operates this site</h2>
             <p>
               This site is operated by Desire E. For privacy questions, email{' '}
-              <a href="mailto:desireintech@gmail.com">desireintech@gmail.com</a>.
+              <a href="mailto:desire@desireedev.site">desire@desireedev.site</a>.
             </p>
 
             <h2>What this site stores on your device</h2>
