@@ -16,6 +16,6 @@ export const profile: Profile = {
     'Building machine learning applications, APIs and data-driven solutions with Python, React, Django and FastAPI.',
   tagline:
     'Building intelligent applications and data-driven solutions that solve real business problems.',
-  email: 'desireintech@gmail.com',
+  email: 'desire@desireedev.site',
   available: true,
 };
